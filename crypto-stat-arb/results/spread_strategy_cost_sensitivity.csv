@@ -1,0 +1,7 @@
+cost_bps,annualized_return,annualized_vol,sharpe,daily_sharpe,sortino,max_drawdown,calmar,hit_rate,avg_trade_return,total_return,n_periods
+0,,,,,,,,,,,
+1,,,,,,,,,,,
+2,,,,,,,,,,,
+5,,,,,,,,,,,
+10,,,,,,,,,,,
+20,,,,,,,,,,,
